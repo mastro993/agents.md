@@ -48,6 +48,7 @@ Every task, sweep the files you touch and their direct callers/callees:
 
 - Before starting a task, rebase the working branch onto `main` to avoid working on stale code.
 - Merge a PR only when explicitly requested; otherwise leave it unmerged.
+- Branch with an open PR: commit and push each follow-up change without being asked, and say so in the reply.
 - Open every PR as a draft (`gh pr create --draft`) using the repository's PR template; open it ready for review only when the user asks.
 - If the PR resolves an issue being worked on, include `Closes #{issue}`.
 - GitHub work: use matching workflow. Discover in the local Gitcrawl archive first; use bare PATH gh with explicit JSON fields for current metadata. PR refs use gh pr view/diff, not web search.
