@@ -39,6 +39,11 @@ Every task, sweep the files you touch and their direct callers/callees:
 
 - Add regression test when it fits
 
+## Skills
+
+- Before creating or editing a skill, load the writing-for-agents skill.
+- Write or rewrite a skill through a fresh subagent briefed with the spec, the behaviors to keep, and the repo conventions. Keep skills lean.
+
 ## PR and CI
 
 - Before starting a task, rebase the working branch onto `main` to avoid working on stale code.
