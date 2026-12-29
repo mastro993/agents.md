@@ -6,6 +6,10 @@
 - Simplify when possible; prefer small (&lt;\~500 LOC), specialized modules grouped by feature and purpose over large files or swiss-army classes.
 - Before writing code, strictly follow the below research rules
 
+## Language
+
+- Conversations with the user can be in Italian. Everything you produce, such as code, docs, commits, and pull requests, is in English unless the user asks otherwise.
+
 ## Cleanup
 
 Every task, sweep the files you touch and their direct callers/callees:
