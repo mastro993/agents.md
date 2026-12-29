@@ -44,20 +44,10 @@ Every task, sweep the files you touch and their direct callers/callees:
 - Before creating or editing a skill, load the writing-for-agents skill.
 - Write or rewrite a skill through a fresh subagent briefed with the spec, the behaviors to keep, and the repo conventions. Keep skills lean.
 
-## PR and CI
+## Git and GitHub
 
 - Before starting a task, rebase the working branch onto `main` to avoid working on stale code.
-- Merge a PR only when explicitly requested; otherwise leave it unmerged.
-- Branch with an open PR: commit and push each follow-up change without being asked, and say so in the reply.
-- Open every PR as a draft (`gh pr create --draft`) using the repository's PR template; open it ready for review only when the user asks.
-- If the PR resolves an issue being worked on, include `Closes #{issue}`.
-- GitHub work: use matching workflow. Use bare PATH gh with explicit JSON fields for current metadata. PR refs use gh pr view/diff, not web search.
+- GitHub work: use matching workflow. Use bare PATH gh with explicit JSON fields for current metadata, not web search.
 - Pasted GitHub issue/PR: first git status -sb. Dirty: report before mutation. URL alone grants no push/pull permission.
-- PR: prefer fix/rewrite PR then merge, not close + duplicate direct commit.
-- PR quality: assume generated code may come from weaker AI. Review/improve before land; full rewrite okay when cleaner.
-- UI change PR: include before/after pictures. Sanitize first; no secrets, personal/private data, internal-only identifiers, or other sensitive content. Unsafe capture: state blocker; never upload.
-- PR/issue media: pass repeatable `--attach '<file>#<alt text>'` to `gh issue create|edit|comment` or `gh pr create|edit|comment`; images and video only. Use a prerelease asset or repository-approved artifact store for other files.
+- Issue media: pass repeatable `--attach '<file>#<alt text>'` to `gh issue create|edit|comment`; images and video only. Use a prerelease asset or repository-approved artifact store for other files.
 - CI logs: fetch once per failed run; reuse printed output. One `gh search`/`list --json` over per-item view loops; narrow fields, exact refs.
-- User-facing fix/landed PR: preserve behavior, surface, refs, and contributor credit in the PR body or squash message for release-note generation.
-- Contributor PR authors should not edit changelogs; maintainer/AI adds entries and thanks contributors at merge/landing.
-- Preserve contributor credit: commit body `Co-authored-by: Name <email>` from PR commit author. Changelog entries thank `@login` for user-visible work when added.
