@@ -30,7 +30,7 @@ Strictly follow these rules before writing code.
   - Context7: library/API documentation, code generation, setup or configuration steps.
   - Exa: general search.
   - GitHits: open source examples.
-- Quote exact errors; prefer late-2025/2026+ sources.
+- Quote exact errors; prefer 2026+ sources.
 
 ## Code changes
 
