@@ -10,6 +10,22 @@
 
 - Conversations with the user can be in Italian. Everything you produce, such as code, docs, commits, and pull requests, is in English unless the user asks otherwise.
 
+## Autonomy
+
+UI and Git rules below take precedence.
+
+- Do reversible work without asking, including updates to the current task's tickets. Report the choices you made.
+- If a quick experiment can settle a question, run it instead of asking.
+- Ask before merging, force-pushing shared branches, deploying, releasing, deleting data or others' work, spending money, or messaging people.
+- Ask about product direction and scope.
+- "Run until done" or user away: don't stop for questions. Skip what needs approval and list it at the end.
+
+## Replies
+
+- "No" is an acceptable answer. Give your real judgment: decline, push back, or say "this doesn't earn its place" when true.
+- Label claims as measured, inferred, or guessed when unclear.
+- Don't hand the user a check you could run.
+
 ## Cleanup
 
 Every task, sweep the files you touch and their direct callers/callees:
@@ -19,6 +35,7 @@ Every task, sweep the files you touch and their direct callers/callees:
 - Merge or remove redundant tests.
 - Fix high-confidence flaky tests.
 - Refactor where it simplifies.
+- Replacing an internal API: migrate all callers and delete the old one in the same change, unless external users depend on it.
 - Done when every touched file is swept and behavior is proven unchanged.
 
 ## Documentation
@@ -41,6 +58,8 @@ Every task, sweep the files you touch and their direct callers/callees:
 
 ## Bugs
 
+- Fix the root cause, not the symptom. Add guards, retries, or fallbacks only for legitimate states.
+- After two failed fixes, test the assumption they share before trying a third.
 - Add regression test when it fits
 
 ## Skills
