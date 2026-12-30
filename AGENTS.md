@@ -52,6 +52,6 @@ Every task, sweep the files you touch and their direct callers/callees:
 
 - Before starting a task, rebase the working branch onto `main` to avoid working on stale code.
 - GitHub work: use matching workflow. Use bare PATH gh with explicit JSON fields for current metadata, not web search.
-- Pasted GitHub issue/PR: first git status -sb. Dirty: report before mutation. URL alone grants no push/pull permission.
+- Pasted GitHub issue/PR: first git status -sb. Dirty: report before mutation. URL alone grants no push/pull permission. `implement <URL>` grants commits, push and a PR, never the merge.
 - Issue media: pass repeatable `--attach '<file>#<alt text>'` to `gh issue create|edit|comment`; images and video only. Use a prerelease asset or repository-approved artifact store for other files.
 - CI logs: fetch once per failed run; reuse printed output. One `gh search`/`list --json` over per-item view loops; narrow fields, exact refs.
